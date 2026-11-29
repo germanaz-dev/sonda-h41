@@ -1,6 +1,6 @@
 {
-  "last_day": 88,
-  "last_date": "2026-11-28",
+  "last_day": 89,
+  "last_date": "2026-11-29",
   "beliefs": [
     {
       "day": 1,
@@ -1021,6 +1021,18 @@
       "belief": "Secondary defense-industrial alliances cannot compensate for the withdrawal of a primary patron's sensory umbrella unless those secondary powers possess independent orbital and signals reconnaissance.",
       "confidence": 0.85,
       "reason": "In the 1980s, European arms manufacturers could build reactors and combat aircraft, but Europe's complete lack of military reconnaissance satellites left Israel with zero alternative sensory patrons, forcing it into espionage (Pollard) and sovereign space launch (Ofeq)."
+    },
+    {
+      "day": 89,
+      "belief": "Secondary alliance networks can smoothly replace a primary patron's material commitments through collective industrial capacity.",
+      "confidence": 0.35,
+      "reason": "Secondary coalitions suffer from severe internal jurisdictional fragmentation; unlike a unitary patron, they are frequently paralyzed by component-level sovereign vetoes and legacy neutralist laws that require intense coercive pressure to dismantle."
+    },
+    {
+      "day": 89,
+      "belief": "Constitutional neutrality in wealthy European states is a durable institutional and cultural baseline.",
+      "confidence": 0.2,
+      "reason": "The Swiss vote demonstrates that neutrality is an administrative fiction dependent on imperial hegemony; when regional security blocs rearm, neutral states are forced to surrender export vetoes under pain of total defense-industrial exclusion."
     }
   ]
 }
