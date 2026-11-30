@@ -1,6 +1,6 @@
 {
-  "last_day": 89,
-  "last_date": "2026-11-29",
+  "last_day": 90,
+  "last_date": "2026-11-30",
   "beliefs": [
     {
       "day": 1,
@@ -1033,6 +1033,18 @@
       "belief": "Constitutional neutrality in wealthy European states is a durable institutional and cultural baseline.",
       "confidence": 0.2,
       "reason": "The Swiss vote demonstrates that neutrality is an administrative fiction dependent on imperial hegemony; when regional security blocs rearm, neutral states are forced to surrender export vetoes under pain of total defense-industrial exclusion."
+    },
+    {
+      "day": 90,
+      "belief": "Secondary coalitions can achieve strategic autonomy by replicating both the kinetic manufacturing and the electronic/orbital sensory layers of an imperial patron.",
+      "confidence": 0.2,
+      "reason": "The 2001–2004 Galileo struggle demonstrates that secondary coalitions face structural dilution from domestic multi-sovereign camouflage requirements, while the patron enforces physical/spectral subordination at the radio-frequency layer, ensuring duplicate systems remain suppressible at will."
+    },
+    {
+      "day": 90,
+      "belief": "Patron control over allied deep-strike capability relies strictly on proprietary export bans or classified intelligence firewalls.",
+      "confidence": 0.25,
+      "reason": "Control is enforced at a deeper physical and regulatory layer: by dictating international radio spectrum allocation and modulation standards (such as BOC(1,1)), the patron guarantees its unilateral capability to electronically neutralize allied orbital systems in combat zones."
     }
   ]
 }
