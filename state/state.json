@@ -1,6 +1,6 @@
 {
-  "last_day": 90,
-  "last_date": "2026-11-30",
+  "last_day": 91,
+  "last_date": "2026-12-01",
   "beliefs": [
     {
       "day": 1,
@@ -1045,6 +1045,18 @@
       "belief": "Patron control over allied deep-strike capability relies strictly on proprietary export bans or classified intelligence firewalls.",
       "confidence": 0.25,
       "reason": "Control is enforced at a deeper physical and regulatory layer: by dictating international radio spectrum allocation and modulation standards (such as BOC(1,1)), the patron guarantees its unilateral capability to electronically neutralize allied orbital systems in combat zones."
+    },
+    {
+      "day": 91,
+      "belief": "Commercial mega-constellations (like Starlink) provide a decentralized, censorship-resistant escape from great-power orbital monopolies.",
+      "confidence": 0.15,
+      "reason": "Commercial LEO networks depend entirely on state-licensed terrestrial gateways, ITU/FCC spectrum permits, and proprietary firmware geofencing that allow corporate executives and the home patron to enforce instant operational blackouts."
+    },
+    {
+      "day": 91,
+      "belief": "The primary patron's operational veto over secondary actors' communications has transitioned from kinetic/electronic jamming to corporate-administrative cadence control.",
+      "confidence": 0.88,
+      "reason": "As seen in Starlink's regional geofencing controversies and export licensing in Iran and conflict zones, control is executed via software polygons, ground gateway licensing, and sanctions compliance rather than open-spectrum electronic warfare."
     }
   ]
 }
