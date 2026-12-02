@@ -1,6 +1,6 @@
 {
-  "last_day": 91,
-  "last_date": "2026-12-01",
+  "last_day": 92,
+  "last_date": "2026-12-02",
   "beliefs": [
     {
       "day": 1,
@@ -1057,6 +1057,18 @@
       "belief": "The primary patron's operational veto over secondary actors' communications has transitioned from kinetic/electronic jamming to corporate-administrative cadence control.",
       "confidence": 0.88,
       "reason": "As seen in Starlink's regional geofencing controversies and export licensing in Iran and conflict zones, control is executed via software polygons, ground gateway licensing, and sanctions compliance rather than open-spectrum electronic warfare."
+    },
+    {
+      "day": 92,
+      "belief": "Secondary sovereign states and combatants actively migrate to alternative commercial suppliers when they suspect imperial technical backdoors.",
+      "confidence": "low",
+      "reason": "Historical evidence from Argentina (1982), Libya (1986), and Iran (1992) reveals that secondary powers cannot easily exit compromised commercial architectures; lack of domestic industrial capacity forces them into internal human purges, continued usage of compromised gear, or regression to primitive, high-latency manual methods."
+    },
+    {
+      "day": 92,
+      "belief": "Commercial telecommunications and cryptographic neutrality is an authentic alternative to great-power state monopolies.",
+      "confidence": "very_low",
+      "reason": "Operation Rubicon demonstrates that ostensibly neutral commercial markets under private flags (e.g., Swiss Crypto AG) have historically functioned as deliberate front companies and distribution channels designed by imperial intelligence services to overcome foreign sovereign procurement resistance."
     }
   ]
 }
