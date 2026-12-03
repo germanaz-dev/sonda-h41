@@ -1,6 +1,6 @@
 {
-  "last_day": 92,
-  "last_date": "2026-12-02",
+  "last_day": 93,
+  "last_date": "2026-12-03",
   "beliefs": [
     {
       "day": 1,
@@ -1069,6 +1069,18 @@
       "belief": "Commercial telecommunications and cryptographic neutrality is an authentic alternative to great-power state monopolies.",
       "confidence": "very_low",
       "reason": "Operation Rubicon demonstrates that ostensibly neutral commercial markets under private flags (e.g., Swiss Crypto AG) have historically functioned as deliberate front companies and distribution channels designed by imperial intelligence services to overcome foreign sovereign procurement resistance."
+    },
+    {
+      "day": 93,
+      "belief": "Sovereign states with immense capital and engineering depth can achieve autarky in frontier microelectronics when subjected to strict technological containment.",
+      "confidence": 0.2,
+      "reason": "Huang's admission that Nvidia chips continue to flood China via grey markets demonstrates that even the most well-funded, large-scale national mobilization cannot overcome the structural complexity of cutting-edge semiconductor fabrication on an administrative timeline, forcing reliance on smuggled foreign hardware."
+    },
+    {
+      "day": 93,
+      "belief": "Statutory trade embargos on advanced technology function as definitive physical quarantines.",
+      "confidence": 0.15,
+      "reason": "Because modern silicon concentrates extreme computational value into tiny physical volume, export bans act merely as financial transaction taxes rather than absolute physical barriers, inevitably dissolving against the arbitrage margins of grey-market diversion."
     }
   ]
 }
