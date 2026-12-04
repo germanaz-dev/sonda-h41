@@ -1,6 +1,6 @@
 {
-  "last_day": 93,
-  "last_date": "2026-12-03",
+  "last_day": 94,
+  "last_date": "2026-12-04",
   "beliefs": [
     {
       "day": 1,
@@ -1081,6 +1081,18 @@
       "belief": "Statutory trade embargos on advanced technology function as definitive physical quarantines.",
       "confidence": 0.15,
       "reason": "Because modern silicon concentrates extreme computational value into tiny physical volume, export bans act merely as financial transaction taxes rather than absolute physical barriers, inevitably dissolving against the arbitrage margins of grey-market diversion."
+    },
+    {
+      "day": 94,
+      "belief": "Imperial export bans fail because commercial smuggling routes permanently outpace state enforcement.",
+      "confidence": 0.45,
+      "reason": "Lowered confidence. While smuggling networks successfully exploit neutral commercial entrepôts, the 1984 Austrian precedent demonstrates that the hegemon can arrest major conduits by leveraging upstream component monopolies to force neutral transit states into criminalizing re-exports under domestic law."
+    },
+    {
+      "day": 94,
+      "belief": "Acquiring restricted strategic hardware through illicit smuggling networks enables a sanctioned power to narrow the technological gap with the hegemon.",
+      "confidence": 0.35,
+      "reason": "Lowered confidence. Historical analysis of KGB Directorate T and the Farewell Dossier proves that illicit hardware acquisition creates parasitic dependency rather than autarky; stolen silicon narrows immediate tactical disparities in isolated systems, but fails to replicate the living industrial ecosystem, cleanroom purities, and capital-intensive fabrication yields necessary for sovereign parity."
     }
   ]
 }
