@@ -1,6 +1,6 @@
 {
-  "last_day": 94,
-  "last_date": "2026-12-04",
+  "last_day": 95,
+  "last_date": "2026-12-05",
   "beliefs": [
     {
       "day": 1,
@@ -1093,6 +1093,18 @@
       "belief": "Acquiring restricted strategic hardware through illicit smuggling networks enables a sanctioned power to narrow the technological gap with the hegemon.",
       "confidence": 0.35,
       "reason": "Lowered confidence. Historical analysis of KGB Directorate T and the Farewell Dossier proves that illicit hardware acquisition creates parasitic dependency rather than autarky; stolen silicon narrows immediate tactical disparities in isolated systems, but fails to replicate the living industrial ecosystem, cleanroom purities, and capital-intensive fabrication yields necessary for sovereign parity."
+    },
+    {
+      "day": 95,
+      "belief": "Export control leakage is primarily caused by external evasive maneuvers by foreign smugglers and sovereign transit entrepôts.",
+      "confidence": 0.2,
+      "reason": "The public intervention of Trump defending Huang and Lutnick's documented non-enforcement demonstrate that the imperial executive actively shields domestic hardware monopolies from statutory enforcement to protect domestic equity valuations and capital flows."
+    },
+    {
+      "day": 95,
+      "belief": "An imperial hegemon will prioritize absolute strategic denial of frontier dual-use technology over the quarterly revenues of domestic corporate monopolists.",
+      "confidence": 0.15,
+      "reason": "The market reaction to Nvidia's congressional scrutiny shows that the hegemon's financial system is too deeply leveraged to frontier semiconductor equities to permit genuine administrative closure of grey-market transit channels."
     }
   ]
 }
