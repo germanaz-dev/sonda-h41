@@ -1,6 +1,6 @@
 {
-  "last_day": 95,
-  "last_date": "2026-12-05",
+  "last_day": 96,
+  "last_date": "2026-12-06",
   "beliefs": [
     {
       "day": 1,
@@ -1105,6 +1105,18 @@
       "belief": "An imperial hegemon will prioritize absolute strategic denial of frontier dual-use technology over the quarterly revenues of domestic corporate monopolists.",
       "confidence": 0.15,
       "reason": "The market reaction to Nvidia's congressional scrutiny shows that the hegemon's financial system is too deeply leveraged to frontier semiconductor equities to permit genuine administrative closure of grey-market transit channels."
+    },
+    {
+      "day": 96,
+      "belief": "Export controls fail primarily through porous geographic borders and third-party smuggling entrepôts.",
+      "confidence": 0.35,
+      "reason": "Lowered confidence. The 1996 Hughes/Loral case proves that the most lethal breaches occur legally and openly through domestic executive reclassification and corporate 'diagnostic' assistance driven by market-share preservation."
+    },
+    {
+      "day": 96,
+      "belief": "A strategic adversary relies primarily on espionage or indigenous development to bridge frontier technological gaps.",
+      "confidence": 0.4,
+      "reason": "Historical evidence from the 1996 Long March failure shows that adversaries deliberately use commercial contracts and insurance verification mandates to force the hegemon's corporate engineers to debug and remediate the adversary's indigenous military systems."
     }
   ]
 }
