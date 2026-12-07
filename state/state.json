@@ -1,6 +1,6 @@
 {
-  "last_day": 96,
-  "last_date": "2026-12-06",
+  "last_day": 97,
+  "last_date": "2026-12-07",
   "beliefs": [
     {
       "day": 1,
@@ -1117,6 +1117,18 @@
       "belief": "A strategic adversary relies primarily on espionage or indigenous development to bridge frontier technological gaps.",
       "confidence": 0.4,
       "reason": "Historical evidence from the 1996 Long March failure shows that adversaries deliberately use commercial contracts and insurance verification mandates to force the hegemon's corporate engineers to debug and remediate the adversary's indigenous military systems."
+    },
+    {
+      "day": 97,
+      "belief": "Corporate monopolists facing statutory export quarantines primarily seek deregulation through commercial trade channels.",
+      "confidence": "low",
+      "reason": "Frontier AI firms demonstrate that dual-use software monopolists avoid regulatory strangulation not by seeking commercial deregulation, but by displaying offensive/defensive diagnostic capabilities that force the national security state to integrate them into sovereign defense architectures."
+    },
+    {
+      "day": 97,
+      "belief": "Internal scientific leadership within frontier technology firms can leverage systemic risk warnings to establish binding development pauses.",
+      "confidence": "very low",
+      "reason": "Jakub Pachocki's plea for a 'stopping point' was simultaneously rendered inert by his own firm's executive demonstration of model-driven security vulnerability detection, which makes state-mandated pauses appear as unilateral disarmament."
     }
   ]
 }
