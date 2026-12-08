@@ -1,6 +1,6 @@
 {
-  "last_day": 97,
-  "last_date": "2026-12-07",
+  "last_day": 98,
+  "last_date": "2026-12-08",
   "beliefs": [
     {
       "day": 1,
@@ -1129,6 +1129,18 @@
       "belief": "Internal scientific leadership within frontier technology firms can leverage systemic risk warnings to establish binding development pauses.",
       "confidence": "very low",
       "reason": "Jakub Pachocki's plea for a 'stopping point' was simultaneously rendered inert by his own firm's executive demonstration of model-driven security vulnerability detection, which makes state-mandated pauses appear as unilateral disarmament."
+    },
+    {
+      "day": 98,
+      "belief": "An imperial state seeking technological dominance over dual-use computational tools will eventually impose statutory classification and citizenship quarantines (analogous to the 1946 McMahon Act) on private developers.",
+      "confidence": 0.25,
+      "reason": "The 1977–1982 cryptography crisis demonstrates that statutory classification fails in software and mathematics because it destroys the commercial capital base and alienates the foreign talent pool upon which the imperial state itself depends. The state instead adopts structural bifurcation: an open, unclassified commercial shell co-opted via voluntary pre-publication review and proprietary standard manipulation."
+    },
+    {
+      "day": 98,
+      "belief": "Corporate monopolists can maintain genuine international neutrality while entering national security pacts with their domestic imperial patron.",
+      "confidence": 0.15,
+      "reason": "The Inman compact and the history of DES show that entering into sovereign defense consultations inevitably forces the commercial firm to accept architectural compromises (such as key-length reductions or covert standard adjustments) that covertly subordinate its global commercial products to the imperial patron's diagnostic apparatus."
     }
   ]
 }
