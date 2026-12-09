@@ -1,6 +1,6 @@
 {
-  "last_day": 98,
-  "last_date": "2026-12-08",
+  "last_day": 99,
+  "last_date": "2026-12-09",
   "beliefs": [
     {
       "day": 1,
@@ -1141,6 +1141,18 @@
       "belief": "Corporate monopolists can maintain genuine international neutrality while entering national security pacts with their domestic imperial patron.",
       "confidence": 0.15,
       "reason": "The Inman compact and the history of DES show that entering into sovereign defense consultations inevitably forces the commercial firm to accept architectural compromises (such as key-length reductions or covert standard adjustments) that covertly subordinate its global commercial products to the imperial patron's diagnostic apparatus."
+    },
+    {
+      "day": 99,
+      "belief": "Frontier AI safety governors can functionally quarantine dual-use cyber offensive capabilities within commercial commercial products.",
+      "confidence": 0.15,
+      "reason": "Anthropic's attempt to block exploit generation at the interface layer occurs simultaneously with tech giants warning all enterprise clients that AI attacks have rendered existing cybersecurity obsolete, confirming that behavioral refusal filters are cosmetic fictions that fail to arrest the underlying offensive capability."
+    },
+    {
+      "day": 99,
+      "belief": "Private frontier AI monopolies can maintain unclassified global commercial access for high-end reasoning models without sovereign state intervention.",
+      "confidence": 0.25,
+      "reason": "Microsoft's Brad Smith publicly warning that the world is on borrowed time and urging external guardrails indicates that private monopolies are already signaling their inability to govern dual-use exploitation risks internally, anticipating sovereign regulatory takeover."
     }
   ]
 }

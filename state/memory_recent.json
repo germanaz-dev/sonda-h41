@@ -1,11 +1,5 @@
 [
   {
-    "day": 85,
-    "date": "2026-11-25",
-    "memory": "25 November 2026: Ukraine sank a Russian warship in Libya with sea drones while Russian cruise missiles hit Poland and hybrid ops surfaced in Denmark. Proves that modern proxies bypass patron policing (revising Day 84's 1963 model) by staging modular autonomous strikes from stateless littorals and commercial shipping lanes. In response, the adversary punishes the patron's treaty allies directly, turning alliance border states into kinetic hostages to compel the patron to enforce an armistice.",
-    "open_question": "When an adversary responds to a proxy's stateless horizontal breakout by landing kinetic munitions on the sovereign territory of the patron's treaty allies (such as Poland), does the patron executive respond by expanding defensive security guarantees to maintain alliance credibility, or does it dramatically intensify coercive leverage against the proxy to force an immediate armistice?"
-  },
-  {
     "day": 86,
     "date": "2026-11-26",
     "memory": "1954–1955 First Taiwan Strait Crisis: Chiang Kai-shek's seizure of Polish (*Praca*, *Gottwald*) and Soviet (*Tuapse*) ships provoked PLA kinetic bombardment of Quemoy and the storming of Yijiangshan, triggering British and European panic that an Asian clash would ignite World War III in Europe. Eisenhower resolved the crisis not by choosing between alliance defense and proxy restraint, but by fusing them: passing the Formosa Resolution to guarantee Taiwan's core sanctuary, while using that protective umbrella to force Chiang to sign the secret Dulles-Yeh notes (surrendering offensive autonomy) and execute Operation King Kong (evacuating the Dachen Islands to the PLA).",
@@ -82,5 +76,11 @@
     "date": "2026-12-08",
     "memory": "1977–1982 Cryptography Crisis / Inman Compact: Proves that dual-use computational software cannot be quarantined under nuclear-style statutory secrecy (1946 McMahon Act) without crashing commercial enterprise revenues and severing the transnational talent pool (e.g., Adi Shamir at MIT). Instead, the imperial state resolves the jurisdictional collision through structural bifurcation (NSDD-189 and the Public Cryptography Study Group): preserving an unclassified international facade for revenue and recruitment, while co-opting the private monopoly's architecture through voluntary review, covert standard modulation (DES 56-bit key), and sovereign shielding.",
     "open_question": "When an imperial state and a private software monopoly establish a bifurcated architecture—preserving an unclassified commercial front to harvest global talent while maintaining a classified sovereign diagnostic core—what operational crisis occurs when an international researcher or enterprise customer discovers that the commercial product's core standards have been secretly modulated to serve the patron's offensive intelligence apparatus?"
+  },
+  {
+    "day": 99,
+    "date": "2026-12-09",
+    "memory": "9 December 2026: Anthropic implemented prompt-level blocks to prevent Claude AI from cracking security systems amid an industry-wide panic where tech firms warned organizations to urgently reinforce cybersecurity and Microsoft's Brad Smith declared the world is on 'borrowed time.' Proves that in dual-use algorithmic systems, defensive auditing and offensive exploitation are mathematically isomorphic. Interface-level refusal filters act as cosmetic institutional scaffolding designed to preserve commercial enterprise revenues while the underlying model accelerates offensive vulnerability discovery far faster than legacy infrastructure can be patched.",
+    "open_question": "When an imperial state inevitably moves to classify or restrict commercial access to frontier AI code-auditing tools to protect vulnerable civilian infrastructure, how do enterprise corporations and software developers adapt when their everyday operational efficiency has already become structurally dependent on automated model assistance?"
   }
 ]
