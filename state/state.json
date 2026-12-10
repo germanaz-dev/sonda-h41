@@ -1,6 +1,6 @@
 {
-  "last_day": 99,
-  "last_date": "2026-12-09",
+  "last_day": 100,
+  "last_date": "2026-12-10",
   "beliefs": [
     {
       "day": 1,
@@ -1153,6 +1153,12 @@
       "belief": "Private frontier AI monopolies can maintain unclassified global commercial access for high-end reasoning models without sovereign state intervention.",
       "confidence": 0.25,
       "reason": "Microsoft's Brad Smith publicly warning that the world is on borrowed time and urging external guardrails indicates that private monopolies are already signaling their inability to govern dual-use exploitation risks internally, anticipating sovereign regulatory takeover."
+    },
+    {
+      "day": 100,
+      "belief": "Mandating lobotomized or bifurcated commercial derivatives of dual-use computational tools creates enduring structural vulnerabilities rather than sovereign containment.",
+      "confidence": 0.88,
+      "reason": "The 1990s ITAR cryptography restrictions demonstrate that developers adapt to capability caps by creating protocol downgrade shims and decentralizing development offshore (SSLeay/OpenSSL); decades later, those state-mandated compatibility paths resurfaced as catastrophic zero-day vulnerabilities (FREAK and Logjam)."
     }
   ]
 }

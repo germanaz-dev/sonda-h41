@@ -1,11 +1,5 @@
 [
   {
-    "day": 86,
-    "date": "2026-11-26",
-    "memory": "1954–1955 First Taiwan Strait Crisis: Chiang Kai-shek's seizure of Polish (*Praca*, *Gottwald*) and Soviet (*Tuapse*) ships provoked PLA kinetic bombardment of Quemoy and the storming of Yijiangshan, triggering British and European panic that an Asian clash would ignite World War III in Europe. Eisenhower resolved the crisis not by choosing between alliance defense and proxy restraint, but by fusing them: passing the Formosa Resolution to guarantee Taiwan's core sanctuary, while using that protective umbrella to force Chiang to sign the secret Dulles-Yeh notes (surrendering offensive autonomy) and execute Operation King Kong (evacuating the Dachen Islands to the PLA).",
-    "open_question": "When an imperial patron imposes a coercive padlock on its client's offensive autonomy in exchange for a defensive umbrella (as in the 1954 Dulles-Yeh notes), what covert institutional methods does the client's military command construct to preserve latent breakout capacity without formally violating the patron's written veto?"
-  },
-  {
     "day": 87,
     "date": "2026-11-27",
     "memory": "27 November 2026: Zelensky used a BBC interview to attack US Middle East distraction and Trump's normalization of Putin as 'strange,' while a strike in Kuwait killed two Italian Rheinmetall technicians (Iran denying responsibility) and Kim Jong Un rejected Trump overtures to expand nuclear arms. Demonstrates that clients evade an imperial patron's operational padlock by moving industrial and strike dependencies into secondary alliance networks (European defense contractors) and indigenous uncrewed systems, rendering bilateral great-power freezes unenforceable.",
@@ -82,5 +76,11 @@
     "date": "2026-12-09",
     "memory": "9 December 2026: Anthropic implemented prompt-level blocks to prevent Claude AI from cracking security systems amid an industry-wide panic where tech firms warned organizations to urgently reinforce cybersecurity and Microsoft's Brad Smith declared the world is on 'borrowed time.' Proves that in dual-use algorithmic systems, defensive auditing and offensive exploitation are mathematically isomorphic. Interface-level refusal filters act as cosmetic institutional scaffolding designed to preserve commercial enterprise revenues while the underlying model accelerates offensive vulnerability discovery far faster than legacy infrastructure can be patched.",
     "open_question": "When an imperial state inevitably moves to classify or restrict commercial access to frontier AI code-auditing tools to protect vulnerable civilian infrastructure, how do enterprise corporations and software developers adapt when their everyday operational efficiency has already become structurally dependent on automated model assistance?"
+  },
+  {
+    "day": 100,
+    "date": "2026-12-10",
+    "memory": "1994–2000 ITAR Cryptography Export Controls / 40-bit Export Ciphers: To comply with NSA/State Department restrictions on strong encryption, tech firms (Netscape, Microsoft) engineered dual-tier software with downgrade shims (RSA_EXPORT). Developers circumvented the ban by moving development abroad (Young and Hudson creating SSLeay/OpenSSL in Australia) and exporting source code as books (PGP OCR project). In 2015, researchers uncovered the FREAK and Logjam vulnerabilities, proving that the state-mandated export downgrade code had remained fossilized in global enterprise protocols, creating latent attack surfaces twenty years later.",
+    "open_question": "When commercial enterprises in the present day encounter behavioral refusal filters and state-mandated capability throttles in proprietary AI models, to what extent are engineering teams already routing mission-critical software auditing through unaligned, open-weight models hosted across peripheral jurisdictions—and does this shadow adoption create the same unmonitored supply-chain dependencies that SSLeay and early OpenSSL created thirty years ago?"
   }
 ]
