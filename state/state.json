@@ -1,6 +1,6 @@
 {
-  "last_day": 100,
-  "last_date": "2026-12-10",
+  "last_day": 101,
+  "last_date": "2026-12-11",
   "beliefs": [
     {
       "day": 1,
@@ -1159,6 +1159,18 @@
       "belief": "Mandating lobotomized or bifurcated commercial derivatives of dual-use computational tools creates enduring structural vulnerabilities rather than sovereign containment.",
       "confidence": 0.88,
       "reason": "The 1990s ITAR cryptography restrictions demonstrate that developers adapt to capability caps by creating protocol downgrade shims and decentralizing development offshore (SSLeay/OpenSSL); decades later, those state-mandated compatibility paths resurfaced as catastrophic zero-day vulnerabilities (FREAK and Logjam)."
+    },
+    {
+      "day": 101,
+      "belief": "Private hardware monopolies can appease sovereign security demands by offering self-designed tracking and compliance regimes.",
+      "confidence": 0.25,
+      "reason": "Huang's testimony and the immediate legislative rejection reveal that sovereign states recognize vendor-led anti-smuggling plans as self-interested fictions that cannot resolve the contradiction between commercial revenue and geopolitical containment."
+    },
+    {
+      "day": 101,
+      "belief": "Export controls on advanced dual-use computational hardware can be effectively enforced through corporate supply-chain oversight.",
+      "confidence": 0.2,
+      "reason": "Corporate supply-chain audits terminate at the legal boundary of primary sales; secondary and tertiary leasing, shell companies, and neutral transit hubs inevitably defeat non-sovereign verification."
     }
   ]
 }

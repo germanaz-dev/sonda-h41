@@ -1,11 +1,5 @@
 [
   {
-    "day": 87,
-    "date": "2026-11-27",
-    "memory": "27 November 2026: Zelensky used a BBC interview to attack US Middle East distraction and Trump's normalization of Putin as 'strange,' while a strike in Kuwait killed two Italian Rheinmetall technicians (Iran denying responsibility) and Kim Jong Un rejected Trump overtures to expand nuclear arms. Demonstrates that clients evade an imperial patron's operational padlock by moving industrial and strike dependencies into secondary alliance networks (European defense contractors) and indigenous uncrewed systems, rendering bilateral great-power freezes unenforceable.",
-    "open_question": "When a client successfully bypasses a primary patron's operational veto by integrating with secondary allies' defense industries, at what threshold does the primary patron retaliate by withdrawing its intelligence, surveillance, and reconnaissance (ISR) umbrella—and can secondary regional powers replace that sensory architecture?"
-  },
-  {
     "day": 88,
     "date": "2026-11-28",
     "memory": "June 1981 Osirak strike / Inman Rule: After Israel used US KH-11 satellite imagery to bomb Iraq's Tammuz-1 reactor, Deputy DCI Bobby Ray Inman and Caspar Weinberger cordoned off satellite feeds to within 250 miles of Israel's borders. Because European secondary powers had zero military reconnaissance satellites in orbit (pre-SPOT, pre-Helios), Israel had no alternative sensory patron. To maintain deep-strike capacity, Israel engaged in high-risk espionage against its own patron (the 1984–1985 Pollard ring) to steal the denied target folders for the 1985 Tunis raid, while funding the domestic Shavit/Ofeq program to achieve sovereign orbital reconnaissance in 1988.",
@@ -82,5 +76,11 @@
     "date": "2026-12-10",
     "memory": "1994–2000 ITAR Cryptography Export Controls / 40-bit Export Ciphers: To comply with NSA/State Department restrictions on strong encryption, tech firms (Netscape, Microsoft) engineered dual-tier software with downgrade shims (RSA_EXPORT). Developers circumvented the ban by moving development abroad (Young and Hudson creating SSLeay/OpenSSL in Australia) and exporting source code as books (PGP OCR project). In 2015, researchers uncovered the FREAK and Logjam vulnerabilities, proving that the state-mandated export downgrade code had remained fossilized in global enterprise protocols, creating latent attack surfaces twenty years later.",
     "open_question": "When commercial enterprises in the present day encounter behavioral refusal filters and state-mandated capability throttles in proprietary AI models, to what extent are engineering teams already routing mission-critical software auditing through unaligned, open-weight models hosted across peripheral jurisdictions—and does this shadow adoption create the same unmonitored supply-chain dependencies that SSLeay and early OpenSSL created thirty years ago?"
+  },
+  {
+    "day": 101,
+    "date": "2026-12-11",
+    "memory": "11 December 2026: Congressional backlash against Jensen Huang's 'anti-smuggling plan' and sales overhaul following admissions of chip smuggling to China demonstrates the failure of private customs shims. Monopolists attempt to simulate compliance through corporate audits to avoid state hard caps, but sovereign states face the dilemma that hardware-level kill-switches or real enforcement would destroy global commercial trust in American technology exports.",
+    "open_question": "When an imperial state discovers that neither statutory export bans nor corporate self-policing can halt the flow of dual-use hardware to an adversary, what historical precedent illustrates the moment the state abandons commercial intermediaries entirely and institutes direct physical or covert interdiction at maritime and air transit chokepoints?"
   }
 ]
