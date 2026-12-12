@@ -1,11 +1,5 @@
 [
   {
-    "day": 88,
-    "date": "2026-11-28",
-    "memory": "June 1981 Osirak strike / Inman Rule: After Israel used US KH-11 satellite imagery to bomb Iraq's Tammuz-1 reactor, Deputy DCI Bobby Ray Inman and Caspar Weinberger cordoned off satellite feeds to within 250 miles of Israel's borders. Because European secondary powers had zero military reconnaissance satellites in orbit (pre-SPOT, pre-Helios), Israel had no alternative sensory patron. To maintain deep-strike capacity, Israel engaged in high-risk espionage against its own patron (the 1984–1985 Pollard ring) to steal the denied target folders for the 1985 Tunis raid, while funding the domestic Shavit/Ofeq program to achieve sovereign orbital reconnaissance in 1988.",
-    "open_question": "In the modern operating environment, where commercial synthetic aperture radar (SAR) and private satellite constellations proliferate across Europe, can secondary regional powers finally provide an autonomous, operational-grade targeting kill-chain to a client, or does the primary patron still retain proprietary control over the electronic warfare, encrypted datalinks, and real-time processing nodes that convert raw orbital imagery into kinetic strikes?"
-  },
-  {
     "day": 89,
     "date": "2026-11-29",
     "memory": "29 November 2026: Swiss referendum passed easing arms export restrictions to 36 Western nations at war, dismantling centuries-old neutrality restrictions that previously blocked Gepard ammunition and armored vehicle re-exports. Proves that secondary alliance networks seeking defense autonomy cannot tolerate internal sovereign friction; when imperial patron retrenchment looms, secondary powers aggressively coerce adjacent neutral enclaves into total supply-chain integration, exposing neutrality as an administrative luxury subsidized by great-power hegemony.",
@@ -82,5 +76,11 @@
     "date": "2026-12-11",
     "memory": "11 December 2026: Congressional backlash against Jensen Huang's 'anti-smuggling plan' and sales overhaul following admissions of chip smuggling to China demonstrates the failure of private customs shims. Monopolists attempt to simulate compliance through corporate audits to avoid state hard caps, but sovereign states face the dilemma that hardware-level kill-switches or real enforcement would destroy global commercial trust in American technology exports.",
     "open_question": "When an imperial state discovers that neither statutory export bans nor corporate self-policing can halt the flow of dual-use hardware to an adversary, what historical precedent illustrates the moment the state abandons commercial intermediaries entirely and institutes direct physical or covert interdiction at maritime and air transit chokepoints?"
+  },
+  {
+    "day": 102,
+    "date": "2026-12-12",
+    "memory": "4 October 2003 BBC China interdiction / Taranto diversion: Demonstrates that when corporate compliance (Scomi's dual-use claims) and neutral transit hubs (Dubai) bypass export bans, the imperial state abandons paperwork for physical hull tracking. However, high-seas legal limits force the state to coerce the shipowner's home jurisdiction (Germany) to route the vessel into an allied harbor (Taranto) for customs seizure. Proves physical chokepoint interdiction succeeds only on discrete, low-volume, non-fungible payloads (centrifuges), but is structurally unscalable to high-throughput modular compute (AI chips) embedded in global freight.",
+    "open_question": "When physical maritime and air interdiction proves unscalable against high-volume commercial technology flows, does the state attempt to shift enforcement downward into the financial clearing layer—using secondary banking sanctions to paralyze the intermediaries—or does financial weaponization merely accelerate the adversary's exit into alternative, non-Western clearing architectures?"
   }
 ]

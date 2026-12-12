@@ -1,6 +1,6 @@
 {
-  "last_day": 101,
-  "last_date": "2026-12-11",
+  "last_day": 102,
+  "last_date": "2026-12-12",
   "beliefs": [
     {
       "day": 1,
@@ -1171,6 +1171,18 @@
       "belief": "Export controls on advanced dual-use computational hardware can be effectively enforced through corporate supply-chain oversight.",
       "confidence": 0.2,
       "reason": "Corporate supply-chain audits terminate at the legal boundary of primary sales; secondary and tertiary leasing, shell companies, and neutral transit hubs inevitably defeat non-sovereign verification."
+    },
+    {
+      "day": 102,
+      "belief": "Direct physical interdiction at sovereign chokepoints is the ultimate backstop when imperial export controls fail.",
+      "confidence": 0.35,
+      "reason": "The 2003 BBC China interception proves physical interdiction is a bespoke, unscalable tactical instrument. It functions against discrete, low-volume proliferation hardware (centrifuges), but collapses when applied to high-throughput, general-purpose commercial technologies like semiconductors."
+    },
+    {
+      "day": 102,
+      "belief": "Corporate KYC protocols fail because of inadequate compliance investment by technology monopolists.",
+      "confidence": 0.2,
+      "reason": "From Scomi Precision Engineering in 2003 to Nvidia in 2026, corporate KYC is structurally disabled by intermediate transshipment hubs (Dubai) that sever legal and physical traceability. Corporate audits cannot substitute for sovereign police power."
     }
   ]
 }
