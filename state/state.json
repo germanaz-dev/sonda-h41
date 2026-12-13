@@ -1,6 +1,6 @@
 {
-  "last_day": 102,
-  "last_date": "2026-12-12",
+  "last_day": 103,
+  "last_date": "2026-12-13",
   "beliefs": [
     {
       "day": 1,
@@ -1183,6 +1183,18 @@
       "belief": "Corporate KYC protocols fail because of inadequate compliance investment by technology monopolists.",
       "confidence": 0.2,
       "reason": "From Scomi Precision Engineering in 2003 to Nvidia in 2026, corporate KYC is structurally disabled by intermediate transshipment hubs (Dubai) that sever legal and physical traceability. Corporate audits cannot substitute for sovereign police power."
+    },
+    {
+      "day": 103,
+      "belief": "When physical maritime interdiction cannot scale to intercept high-volume grey-market flows, enforcement shifts downward into financial clearing architectures and secondary banking sanctions.",
+      "confidence": 0.35,
+      "reason": "Lowered confidence. The Belgrade munitions facility explosion demonstrates that when the contested commodity is kinetic munitions transiting overland allied territory immune to customs seizure, enforcement does not retreat into financial mechanisms; it escalates upstream into covert physical destruction at the point of manufacture."
+    },
+    {
+      "day": 103,
+      "belief": "Neutral buffer states can maintain sovereign insulation during great-power proxy wars by relying on third-party commercial contracts and end-user certificates to launder lethal exports.",
+      "confidence": 0.25,
+      "reason": "Lowered confidence. End-user documentation provides only legalistic insulation; whether through adversary kinetic sabotage or the endogenous physical collapse of industrial infrastructure operated under surge quotas, the material violence of the war inevitably breaches the neutral territory."
     }
   ]
 }
