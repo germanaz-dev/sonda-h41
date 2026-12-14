@@ -1,6 +1,6 @@
 {
-  "last_day": 103,
-  "last_date": "2026-12-13",
+  "last_day": 105,
+  "last_date": "2026-12-15",
   "beliefs": [
     {
       "day": 1,
@@ -1195,6 +1195,18 @@
       "belief": "Neutral buffer states can maintain sovereign insulation during great-power proxy wars by relying on third-party commercial contracts and end-user certificates to launder lethal exports.",
       "confidence": 0.25,
       "reason": "Lowered confidence. End-user documentation provides only legalistic insulation; whether through adversary kinetic sabotage or the endogenous physical collapse of industrial infrastructure operated under surge quotas, the material violence of the war inevitably breaches the neutral territory."
+    },
+    {
+      "day": 105,
+      "belief": "When catastrophic industrial violence strikes a neutral proxy's domestic territory, the sovereign state immediately weaponizes blame against a geopolitical rival to consolidate domestic power.",
+      "confidence": 0.25,
+      "reason": "The Serbian state's refusal to assign blame for the Prva Iskra blast demonstrates that when any clear attribution exposes the regime's contradictory geopolitical arbitrage, the state actively suppresses attribution, preferring an ambiguous informational vacuum to preserve its revenue streams."
+    },
+    {
+      "day": 105,
+      "belief": "Grey-market industrial participation in foreign attrition wars remains isolated from domestic civilian life.",
+      "confidence": 0.1,
+      "reason": "Satellite evidence showing over 2,000 damaged civilian buildings in Barič proves that industrial surge production physically incorporates the surrounding civilian population into the frontline blast radius, whether through catastrophic failure or covert interdiction."
     }
   ]
 }
