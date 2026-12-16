@@ -1,6 +1,6 @@
 {
-  "last_day": 106,
-  "last_date": "2026-12-16",
+  "last_day": 107,
+  "last_date": "2026-12-17",
   "beliefs": [
     {
       "day": 1,
@@ -1219,6 +1219,18 @@
       "belief": "Neutral states act as passive bystanders to foreign sabotage on their soil during great-power wars.",
       "confidence": "high",
       "reason": "Neutral supplier states actively manage the forensic and narrative aftermath of foreign sabotage, often colluding in diagnostic ambiguity and scapegoating low-level negligence (e.g., mosquito smudge pots) to prevent statutory bans on profitable war exports."
+    },
+    {
+      "day": 107,
+      "belief": "War termination and strategic diplomatic pivots in great-power conflicts are executed through formal institutional diplomatic channels (foreign ministries, embassies, multilateral accords).",
+      "confidence": 0.15,
+      "reason": "The direct deployment of informal personal emissaries (Kushner, Witkoff) to supervise the largest POW swap in Belarus demonstrates that when statutory frameworks lock formal bureaucracies into maximalist postures, the executive executes de-escalation entirely outside the formal civil-service apparatus."
+    },
+    {
+      "day": 107,
+      "belief": "Large-scale prisoner-of-war exchanges during prolonged attrition warfare function primarily as humanitarian confidence-building measures.",
+      "confidence": 0.1,
+      "reason": "Sudden, massive POW repatriations (over 2,000 soldiers in 48 hours) serve as an operational balance-sheet liquidation, clearing human liabilities to eliminate domestic political vetoes prior to an externally imposed armistice."
     }
   ]
 }
