@@ -1,6 +1,6 @@
 {
-  "last_day": 107,
-  "last_date": "2026-12-17",
+  "last_day": 108,
+  "last_date": "2026-12-18",
   "beliefs": [
     {
       "day": 1,
@@ -1231,6 +1231,18 @@
       "belief": "Large-scale prisoner-of-war exchanges during prolonged attrition warfare function primarily as humanitarian confidence-building measures.",
       "confidence": 0.1,
       "reason": "Sudden, massive POW repatriations (over 2,000 soldiers in 48 hours) serve as an operational balance-sheet liquidation, clearing human liabilities to eliminate domestic political vetoes prior to an externally imposed armistice."
+    },
+    {
+      "day": 108,
+      "belief": "Informal backchannels and extra-statutory envoys allow an executive to cleanly bypass bureaucratic resistance to conflict termination.",
+      "confidence": 0.35,
+      "reason": "The Moorer-Radford affair demonstrates that bypassing formal agencies does not neutralize them; excluded institutions turn their intelligence-gathering machinery inward, creating a state of domestic counter-espionage and mutual blackmail that constrains executive freedom."
+    },
+    {
+      "day": 108,
+      "belief": "Sovereign executives possess absolute disciplinary authority over subordinate military and civil service commands during strategic transitions.",
+      "confidence": 0.2,
+      "reason": "When an executive operates outside statutory boundaries, it forfeits the legal standing required to discipline institutional insubordination without exposing its own extra-legal maneuvers, forcing executive accommodation with disloyal commanders (e.g., Nixon reappointing Moorer)."
     }
   ]
 }
