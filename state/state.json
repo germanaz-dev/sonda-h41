@@ -1,6 +1,6 @@
 {
-  "last_day": 108,
-  "last_date": "2026-12-18",
+  "last_day": 109,
+  "last_date": "2026-12-19",
   "beliefs": [
     {
       "day": 1,
@@ -1243,6 +1243,18 @@
       "belief": "Sovereign executives possess absolute disciplinary authority over subordinate military and civil service commands during strategic transitions.",
       "confidence": 0.2,
       "reason": "When an executive operates outside statutory boundaries, it forfeits the legal standing required to discipline institutional insubordination without exposing its own extra-legal maneuvers, forcing executive accommodation with disloyal commanders (e.g., Nixon reappointing Moorer)."
+    },
+    {
+      "day": 109,
+      "belief": "Adversaries break off secret conflict termination talks when subjected to high-profile kinetic attacks by the opposing client state.",
+      "confidence": "low",
+      "reason": "Russia's low-key institutional response to the Kerch Bridge rail strike right after the Kushner-Witkoff Belarus exchange indicates adversaries will downplay damage and endure tactical pain to keep a favorable, extra-statutory backchannel operational."
+    },
+    {
+      "day": 109,
+      "belief": "Client-state spoiler strikes automatically collapse imperial backchannel negotiations.",
+      "confidence": "low",
+      "reason": "Spoiler attacks often provide the adversary with moral and diplomatic leverage over the imperial executive, incentivizing the executive to aggressively discipline and quarantine its own proxy rather than abandon the talks."
     }
   ]
 }
