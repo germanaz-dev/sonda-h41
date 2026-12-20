@@ -1,6 +1,6 @@
 {
-  "last_day": 109,
-  "last_date": "2026-12-19",
+  "last_day": 110,
+  "last_date": "2026-12-20",
   "beliefs": [
     {
       "day": 1,
@@ -1255,6 +1255,18 @@
       "belief": "Client-state spoiler strikes automatically collapse imperial backchannel negotiations.",
       "confidence": "low",
       "reason": "Spoiler attacks often provide the adversary with moral and diplomatic leverage over the imperial executive, incentivizing the executive to aggressively discipline and quarantine its own proxy rather than abandon the talks."
+    },
+    {
+      "day": 110,
+      "belief": "An imperial executive disciplines a recalcitrant client during secret conflict liquidation through public diplomatic ultimatums or threats of aid cutoffs.",
+      "confidence": "low",
+      "reason": "The 1953 Syngman Rhee crisis demonstrates that public executive ultimatums are politically impossible when domestic legislative factions venerate the client; enforcement must instead be executed through physical consumption throttles (48–72 hour fuel/ammo reserves), classified decapitation plans (Operation Everready), and passive tolerance of adversary kinetic strikes on client positions."
+    },
+    {
+      "day": 110,
+      "belief": "Adversaries exploit client-state spoiler attacks to break off peace talks with the patron.",
+      "confidence": "low",
+      "reason": "Both Beijing in 1953 and Moscow in 2026 absorbed proxy provocations because preserving the private liquidation channel with the executive offered deeper strategic gains; the adversary actively uses proxy insubordination to demand the patron tighten operational control and disarm its own client."
     }
   ]
 }
