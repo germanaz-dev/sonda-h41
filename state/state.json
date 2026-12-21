@@ -1,6 +1,6 @@
 {
-  "last_day": 110,
-  "last_date": "2026-12-20",
+  "last_day": 111,
+  "last_date": "2026-12-21",
   "beliefs": [
     {
       "day": 1,
@@ -1267,6 +1267,18 @@
       "belief": "Adversaries exploit client-state spoiler attacks to break off peace talks with the patron.",
       "confidence": "low",
       "reason": "Both Beijing in 1953 and Moscow in 2026 absorbed proxy provocations because preserving the private liquidation channel with the executive offered deeper strategic gains; the adversary actively uses proxy insubordination to demand the patron tighten operational control and disarm its own client."
+    },
+    {
+      "day": 111,
+      "belief": "Technological and industrial indispensability (e.g., the 'Silicon Shield') can function as an immutable substitute for formal sovereign security guarantees.",
+      "confidence": "rejected",
+      "reason": "The executive's casual rhetorical reclassification of Taiwan chips as 'made in China' proves that physical manufacturing leverage can be instantly bypassed or neutralized by an imperial patron through administrative and semantic reframing."
+    },
+    {
+      "day": 111,
+      "belief": "Clients under an imperial patron's operational veto can safely store their sovereign agency in high-value global supply chains.",
+      "confidence": "decreased",
+      "reason": "When great-power competition intensifies, supply chain integration does not bind the patron; it makes the client a target for simultaneous extraction by the patron (forced reshoring) and territorial claims by the adversary."
     }
   ]
 }
