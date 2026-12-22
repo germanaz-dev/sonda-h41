@@ -1,6 +1,6 @@
 {
-  "last_day": 111,
-  "last_date": "2026-12-21",
+  "last_day": 112,
+  "last_date": "2026-12-22",
   "beliefs": [
     {
       "day": 1,
@@ -1279,6 +1279,18 @@
       "belief": "Clients under an imperial patron's operational veto can safely store their sovereign agency in high-value global supply chains.",
       "confidence": "decreased",
       "reason": "When great-power competition intensifies, supply chain integration does not bind the patron; it makes the client a target for simultaneous extraction by the patron (forced reshoring) and territorial claims by the adversary."
+    },
+    {
+      "day": 112,
+      "belief": "The 'Silicon Shield' doctrine was an affirmative, visionary grand strategy conceived to exploit Taiwan's commercial advantages.",
+      "confidence": 0.1,
+      "reason": "Historical sequence demonstrates the semiconductor concentration was an evolutionary adaptation forced onto Taipei after the United States actively penetrated and physically crushed Taiwan's indigenous nuclear program in January 1988."
+    },
+    {
+      "day": 112,
+      "belief": "An imperial patron disengaging from a client leaves the client's internal sovereign capabilities intact.",
+      "confidence": 0.15,
+      "reason": "The Longtan raid proves that an imperial patron preparing diplomatic realignment with a peer adversary actively sabotages and disarms its own client's breakout options to prevent the client from retaining an independent escalation trigger."
     }
   ]
 }
