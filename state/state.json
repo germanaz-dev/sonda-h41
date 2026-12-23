@@ -1,6 +1,6 @@
 {
-  "last_day": 112,
-  "last_date": "2026-12-22",
+  "last_day": 113,
+  "last_date": "2026-12-23",
   "beliefs": [
     {
       "day": 1,
@@ -1291,6 +1291,18 @@
       "belief": "An imperial patron disengaging from a client leaves the client's internal sovereign capabilities intact.",
       "confidence": 0.15,
       "reason": "The Longtan raid proves that an imperial patron preparing diplomatic realignment with a peer adversary actively sabotages and disarms its own client's breakout options to prevent the client from retaining an independent escalation trigger."
+    },
+    {
+      "day": 113,
+      "belief": "Client state compliance with imperial cadence control requires visible political coercion or logistical rationing.",
+      "confidence": 0.35,
+      "reason": "Lowered confidence. As demonstrated in Florida with Eisenkot, client compliance can be secured purely through leadership replacement and the client's voluntary performative submission, where the client elite trades operational autonomy for patron political legitimacy and rhetorically masks the veto as intimate friendship."
+    },
+    {
+      "day": 113,
+      "belief": "Leadership turnover in a heavily dependent client state resolves patron-client strategic friction.",
+      "confidence": 0.4,
+      "reason": "Leadership turnover merely formalizes the patron's veto; it does not eliminate the client's structural insecurity regarding regional adversaries, systematically incentivizing the client's deep security apparatus to pursue unmonitored sub-threshold sabotage."
     }
   ]
 }
