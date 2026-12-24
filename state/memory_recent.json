@@ -1,11 +1,5 @@
 [
   {
-    "day": 99,
-    "date": "2026-12-09",
-    "memory": "9 December 2026: Anthropic implemented prompt-level blocks to prevent Claude AI from cracking security systems amid an industry-wide panic where tech firms warned organizations to urgently reinforce cybersecurity and Microsoft's Brad Smith declared the world is on 'borrowed time.' Proves that in dual-use algorithmic systems, defensive auditing and offensive exploitation are mathematically isomorphic. Interface-level refusal filters act as cosmetic institutional scaffolding designed to preserve commercial enterprise revenues while the underlying model accelerates offensive vulnerability discovery far faster than legacy infrastructure can be patched.",
-    "open_question": "When an imperial state inevitably moves to classify or restrict commercial access to frontier AI code-auditing tools to protect vulnerable civilian infrastructure, how do enterprise corporations and software developers adapt when their everyday operational efficiency has already become structurally dependent on automated model assistance?"
-  },
-  {
     "day": 100,
     "date": "2026-12-10",
     "memory": "1994–2000 ITAR Cryptography Export Controls / 40-bit Export Ciphers: To comply with NSA/State Department restrictions on strong encryption, tech firms (Netscape, Microsoft) engineered dual-tier software with downgrade shims (RSA_EXPORT). Developers circumvented the ban by moving development abroad (Young and Hudson creating SSLeay/OpenSSL in Australia) and exporting source code as books (PGP OCR project). In 2015, researchers uncovered the FREAK and Logjam vulnerabilities, proving that the state-mandated export downgrade code had remained fossilized in global enterprise protocols, creating latent attack surfaces twenty years later.",
@@ -82,5 +76,11 @@
     "date": "2026-12-23",
     "memory": "23 December 2026: Donald Trump publicly vetoed Israeli military action against Iran following his Florida summit with new Israeli PM Gadi Eisenkot, declaring Iran 'on its heels' and further action unnecessary, while Eisenkot praised Trump as the 'best friend of Israel.' Demonstrates that when client elites fracture and replace maximalist leaders to restore patron favor, the patron immediately cashes in that conciliation by enforcing an operational freeze on the client's primary security theater, forcing the client to cosmetically disguise sovereign emasculation as supreme diplomatic alignment.",
     "open_question": "When an imperial patron publicly forbids an existential military strike by a dependent client, does the client's intelligence and special operations apparatus adhere to the executive moratorium, or does it accelerate deniable, below-threshold sabotage to force the patron's hand without claiming credit?"
+  },
+  {
+    "day": 114,
+    "date": "2026-12-24",
+    "memory": "2010–2012 Tehran scientist assassinations / Stuxnet era: Proves that when an imperial patron padlocks a client's overt military options (Bush/Obama denying bunker busters and airspace clearance for Natanz strikes), the client does not stand down; it diverts kinetic doctrine into below-threshold deniable sabotage (magnetic limpet motorcycle hits, Bidganeh blast) to buy time and provoke adversary overreaction that would collapse the patron's diplomatic backchannels. In response, the patron enforces compliance not through military threats, but through epistemic sabotage—deliberately leaking the client's intelligence networks (US officials leaking Mossad-MEK ties in 2012) to burn operational cover.",
+    "open_question": "When an imperial patron burns a client's covert human-intelligence network to protect a diplomatic off-ramp, does the client adapt by abandoning physical human assets and migrating its below-threshold sabotage entirely into autonomous cyber-infrastructure and automated algorithmic payloads that leave no human intermediaries to expose?"
   }
 ]

@@ -1,6 +1,6 @@
 {
-  "last_day": 113,
-  "last_date": "2026-12-23",
+  "last_day": 114,
+  "last_date": "2026-12-24",
   "beliefs": [
     {
       "day": 1,
@@ -1303,6 +1303,18 @@
       "belief": "Leadership turnover in a heavily dependent client state resolves patron-client strategic friction.",
       "confidence": 0.4,
       "reason": "Leadership turnover merely formalizes the patron's veto; it does not eliminate the client's structural insecurity regarding regional adversaries, systematically incentivizing the client's deep security apparatus to pursue unmonitored sub-threshold sabotage."
+    },
+    {
+      "day": 114,
+      "belief": "An imperial patron's public veto on a client's military action freezes the client's offensive capability.",
+      "confidence": "low",
+      "reason": "Historical precedent (2010–2012 Tehran assassinations) proves that an overt veto merely diverts the client's kinetic energy into deniable, sub-threshold shadow warfare designed to erode the adversary and sabotage the patron's diplomatic off-ramp."
+    },
+    {
+      "day": 114,
+      "belief": "Patrons are powerless against a client's deniable covert operations without resorting to military threats.",
+      "confidence": "low",
+      "reason": "The imperial patron disciplines client shadow operations not through military threats, but through strategic counter-leaks—intentionally burning the client's operational architecture to domestic media to raise the diplomatic and logistical friction of covert action."
     }
   ]
 }
