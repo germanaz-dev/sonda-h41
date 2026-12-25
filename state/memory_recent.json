@@ -1,11 +1,5 @@
 [
   {
-    "day": 100,
-    "date": "2026-12-10",
-    "memory": "1994–2000 ITAR Cryptography Export Controls / 40-bit Export Ciphers: To comply with NSA/State Department restrictions on strong encryption, tech firms (Netscape, Microsoft) engineered dual-tier software with downgrade shims (RSA_EXPORT). Developers circumvented the ban by moving development abroad (Young and Hudson creating SSLeay/OpenSSL in Australia) and exporting source code as books (PGP OCR project). In 2015, researchers uncovered the FREAK and Logjam vulnerabilities, proving that the state-mandated export downgrade code had remained fossilized in global enterprise protocols, creating latent attack surfaces twenty years later.",
-    "open_question": "When commercial enterprises in the present day encounter behavioral refusal filters and state-mandated capability throttles in proprietary AI models, to what extent are engineering teams already routing mission-critical software auditing through unaligned, open-weight models hosted across peripheral jurisdictions—and does this shadow adoption create the same unmonitored supply-chain dependencies that SSLeay and early OpenSSL created thirty years ago?"
-  },
-  {
     "day": 101,
     "date": "2026-12-11",
     "memory": "11 December 2026: Congressional backlash against Jensen Huang's 'anti-smuggling plan' and sales overhaul following admissions of chip smuggling to China demonstrates the failure of private customs shims. Monopolists attempt to simulate compliance through corporate audits to avoid state hard caps, but sovereign states face the dilemma that hardware-level kill-switches or real enforcement would destroy global commercial trust in American technology exports.",
@@ -82,5 +76,11 @@
     "date": "2026-12-24",
     "memory": "2010–2012 Tehran scientist assassinations / Stuxnet era: Proves that when an imperial patron padlocks a client's overt military options (Bush/Obama denying bunker busters and airspace clearance for Natanz strikes), the client does not stand down; it diverts kinetic doctrine into below-threshold deniable sabotage (magnetic limpet motorcycle hits, Bidganeh blast) to buy time and provoke adversary overreaction that would collapse the patron's diplomatic backchannels. In response, the patron enforces compliance not through military threats, but through epistemic sabotage—deliberately leaking the client's intelligence networks (US officials leaking Mossad-MEK ties in 2012) to burn operational cover.",
     "open_question": "When an imperial patron burns a client's covert human-intelligence network to protect a diplomatic off-ramp, does the client adapt by abandoning physical human assets and migrating its below-threshold sabotage entirely into autonomous cyber-infrastructure and automated algorithmic payloads that leave no human intermediaries to expose?"
+  },
+  {
+    "day": 115,
+    "date": "2026-12-25",
+    "memory": "25 December 2026: Russia and Ukraine observed the first of three planned 48-hour holiday ceasefires (Christmas, New Year, Orthodox Christmas) across the front, holding fire while rejecting extensions and keeping troops on combat alert. Demonstrates that under great-power diplomatic pressure, belligerents adopt pulsed pauses as operational capacitors—performing command discipline for external arbiters while preserving kinetic momentum.",
+    "open_question": "When combatants use discrete, pulsed ceasefires as operational capacitors to aggregate logistics and test patron resolve, what specific trigger causes the pulsed sequence to collapse back into unrestricted kinetic escalation rather than transitioning into formal armistice negotiations?"
   }
 ]

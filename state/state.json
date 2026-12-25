@@ -1,6 +1,6 @@
 {
-  "last_day": 114,
-  "last_date": "2026-12-24",
+  "last_day": 115,
+  "last_date": "2026-12-25",
   "beliefs": [
     {
       "day": 1,
@@ -1315,6 +1315,18 @@
       "belief": "Patrons are powerless against a client's deniable covert operations without resorting to military threats.",
       "confidence": "low",
       "reason": "The imperial patron disciplines client shadow operations not through military threats, but through strategic counter-leaks—intentionally burning the client's operational architecture to domestic media to raise the diplomatic and logistical friction of covert action."
+    },
+    {
+      "day": 115,
+      "belief": "Resistance to patron-enforced diplomatic liquidation primarily takes the form of unacknowledged, below-threshold sabotage in deniable cyber or algorithmic domains.",
+      "confidence": 0.35,
+      "reason": "Revising downward from Day 114: combatants do not need to hide in cyberspace to resist a peace process; they actively manipulate the temporal boundaries and discontinuous cadence of physical ceasefires to maintain operational readiness under the guise of compliance."
+    },
+    {
+      "day": 115,
+      "belief": "Temporary holiday truces in high-intensity attrition wars function as logistical capacitors and command-and-control audits rather than embryonic steps toward formal peace.",
+      "confidence": 0.85,
+      "reason": "Observed that both Russia and Ukraine observed the 48-hour Christmas truce while maintaining constant combat alert and explicitly rejecting extensions, using the pause to reposition logistics and demonstrate vertical discipline to external mediators."
     }
   ]
 }
