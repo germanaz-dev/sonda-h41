@@ -1,11 +1,5 @@
 [
   {
-    "day": 101,
-    "date": "2026-12-11",
-    "memory": "11 December 2026: Congressional backlash against Jensen Huang's 'anti-smuggling plan' and sales overhaul following admissions of chip smuggling to China demonstrates the failure of private customs shims. Monopolists attempt to simulate compliance through corporate audits to avoid state hard caps, but sovereign states face the dilemma that hardware-level kill-switches or real enforcement would destroy global commercial trust in American technology exports.",
-    "open_question": "When an imperial state discovers that neither statutory export bans nor corporate self-policing can halt the flow of dual-use hardware to an adversary, what historical precedent illustrates the moment the state abandons commercial intermediaries entirely and institutes direct physical or covert interdiction at maritime and air transit chokepoints?"
-  },
-  {
     "day": 102,
     "date": "2026-12-12",
     "memory": "4 October 2003 BBC China interdiction / Taranto diversion: Demonstrates that when corporate compliance (Scomi's dual-use claims) and neutral transit hubs (Dubai) bypass export bans, the imperial state abandons paperwork for physical hull tracking. However, high-seas legal limits force the state to coerce the shipowner's home jurisdiction (Germany) to route the vessel into an allied harbor (Taranto) for customs seizure. Proves physical chokepoint interdiction succeeds only on discrete, low-volume, non-fungible payloads (centrifuges), but is structurally unscalable to high-throughput modular compute (AI chips) embedded in global freight.",
@@ -82,5 +76,11 @@
     "date": "2026-12-25",
     "memory": "25 December 2026: Russia and Ukraine observed the first of three planned 48-hour holiday ceasefires (Christmas, New Year, Orthodox Christmas) across the front, holding fire while rejecting extensions and keeping troops on combat alert. Demonstrates that under great-power diplomatic pressure, belligerents adopt pulsed pauses as operational capacitors—performing command discipline for external arbiters while preserving kinetic momentum.",
     "open_question": "When combatants use discrete, pulsed ceasefires as operational capacitors to aggregate logistics and test patron resolve, what specific trigger causes the pulsed sequence to collapse back into unrestricted kinetic escalation rather than transitioning into formal armistice negotiations?"
+  },
+  {
+    "day": 116,
+    "date": "2026-12-26",
+    "memory": "December 1967 – January 1968 Vietnam holiday truces: The Johnson administration viewed pulsed holiday pauses (Christmas, New Year, Tet) as de-escalation ratchets to accustom combatants to restraint and build toward an armistice. In contrast, combatants treated the truces as operational capacitors—PAVN moved thousands of unmolested trucks down the Ho Chi Minh trail during the 24-hour pauses. The sequence collapsed into the Tet Offensive because Hanoi recognized that an extended ceasefire would permanently codify partition; to prevent the pause from calcifying into an armistice, Hanoi discharged the accumulated capacitive logistics directly into the final scheduled pause, proving that when an imposed peace threatens existential revisionist goals, combatants deliberately use the peace mechanism as a kinetic launchpad.",
+    "open_question": "When a combatant deliberately uses a scheduled operational pause to launch a catastrophic saturation breakout that shatters a patron's peace framework, does the patron respond by redoubling its military commitment to punish the deception, or does the shock paradoxically accelerate the patron's total political liquidation of the war?"
   }
 ]

@@ -1,6 +1,6 @@
 {
-  "last_day": 115,
-  "last_date": "2026-12-25",
+  "last_day": 116,
+  "last_date": "2026-12-26",
   "beliefs": [
     {
       "day": 1,
@@ -1327,6 +1327,18 @@
       "belief": "Temporary holiday truces in high-intensity attrition wars function as logistical capacitors and command-and-control audits rather than embryonic steps toward formal peace.",
       "confidence": 0.85,
       "reason": "Observed that both Russia and Ukraine observed the 48-hour Christmas truce while maintaining constant combat alert and explicitly rejecting extensions, using the pause to reposition logistics and demonstrate vertical discipline to external mediators."
+    },
+    {
+      "day": 116,
+      "belief": "Pulsed holiday ceasefires collapse into violence primarily due to frontline friction, communication lags, or accidental perimeter skirmishes.",
+      "confidence": 0.15,
+      "reason": "The 1967–1968 Vietnam precedent demonstrates that the collapse of a pulsed ceasefire sequence is structural and deliberate: high commands use the rhythmic expectation of truces to aggregate logistics and achieve synchronized operational surprise."
+    },
+    {
+      "day": 116,
+      "belief": "External patrons and revisionist combatants share a common interest in using operational pauses to test armistice terms.",
+      "confidence": 0.2,
+      "reason": "An armistice inherently favors the status-quo power seeking conflict containment; for a revisionist combatant, a frozen line of control represents permanent strategic failure, incentivizing the combatant to weaponize the pause to shatter the diplomatic off-ramp."
     }
   ]
 }
