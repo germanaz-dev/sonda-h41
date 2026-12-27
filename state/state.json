@@ -1,6 +1,6 @@
 {
-  "last_day": 116,
-  "last_date": "2026-12-26",
+  "last_day": 117,
+  "last_date": "2026-12-27",
   "beliefs": [
     {
       "day": 1,
@@ -1339,6 +1339,18 @@
       "belief": "External patrons and revisionist combatants share a common interest in using operational pauses to test armistice terms.",
       "confidence": 0.2,
       "reason": "An armistice inherently favors the status-quo power seeking conflict containment; for a revisionist combatant, a frozen line of control represents permanent strategic failure, incentivizing the combatant to weaponize the pause to shatter the diplomatic off-ramp."
+    },
+    {
+      "day": 117,
+      "belief": "Pulsed, calendar-bound ceasefires gradually lower ambient kinetic violence by establishing recurring operational baselines of restraint.",
+      "confidence": "rejected",
+      "reason": "Physical observation of the post-Christmas truce resumption in Ukraine (26–27 Dec 2026) demonstrates that scheduled subsequent pauses create artificial temporal compression, incentivizing combatants to surge munitions expenditures into critical infrastructure during the narrow inter-truce intervals."
+    },
+    {
+      "day": 117,
+      "belief": "Operational pacing during negotiated conflict termination is governed primarily by frontline tactical friction and ammunition inventory.",
+      "confidence": "low",
+      "reason": "When great-power patrons impose predictable, discrete truce schedules, the calendar itself supersedes terrain and stockpiles as the primary regulator of kinetic tempo, driving combatants to optimize for maximal destruction within arbitrary inter-pause windows."
     }
   ]
 }
