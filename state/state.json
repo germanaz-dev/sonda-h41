@@ -1,6 +1,6 @@
 {
-  "last_day": 117,
-  "last_date": "2026-12-27",
+  "last_day": 118,
+  "last_date": "2026-12-28",
   "beliefs": [
     {
       "day": 1,
@@ -1351,6 +1351,18 @@
       "belief": "Operational pacing during negotiated conflict termination is governed primarily by frontline tactical friction and ammunition inventory.",
       "confidence": "low",
       "reason": "When great-power patrons impose predictable, discrete truce schedules, the calendar itself supersedes terrain and stockpiles as the primary regulator of kinetic tempo, driving combatants to optimize for maximal destruction within arbitrary inter-pause windows."
+    },
+    {
+      "day": 118,
+      "belief": "In a pulsed ceasefire framework, the victim state will eventually defect from the sequence to escape methodical destruction during the gaps.",
+      "confidence": "low",
+      "reason": "Beirut 1982 demonstrates that an encircled or outmatched defender cannot defect from scheduled pauses, because breaking the truce framework removes the only diplomatic friction restraining the attacker from total annihilation. The victim is forced to cling to every pause despite the systematic infrastructure destruction in the intervals."
+    },
+    {
+      "day": 118,
+      "belief": "Patron-enforced standstill armistices reverse or neutralize the operational gains made by an attacker during inter-pause kinetic surges.",
+      "confidence": "low",
+      "reason": "When the imperial patron finally imposes a permanent halt (as Reagan did on 12 August 1982), the cumulative degradation of municipal life support has already achieved the attacker's primary strategic aim. The armistice merely supervises the capitulation or liquidation of an enclave rendered materially uninhabitable."
     }
   ]
 }
