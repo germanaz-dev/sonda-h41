@@ -1,6 +1,6 @@
 {
-  "last_day": 118,
-  "last_date": "2026-12-28",
+  "last_day": 119,
+  "last_date": "2026-12-29",
   "beliefs": [
     {
       "day": 1,
@@ -1363,6 +1363,18 @@
       "belief": "Patron-enforced standstill armistices reverse or neutralize the operational gains made by an attacker during inter-pause kinetic surges.",
       "confidence": "low",
       "reason": "When the imperial patron finally imposes a permanent halt (as Reagan did on 12 August 1982), the cumulative degradation of municipal life support has already achieved the attacker's primary strategic aim. The armistice merely supervises the capitulation or liquidation of an enclave rendered materially uninhabitable."
+    },
+    {
+      "day": 119,
+      "belief": "Imperial vetoes on client offensive operations suppress kinetic activity across the regional theater.",
+      "confidence": "rejected",
+      "reason": "Observed that Trump's public veto of Israeli strikes on Iran on 23 December did not reduce violence; it merely redirected kinetic targeting horizontally into southern Lebanon against Hezbollah on 27 December, confirming that client violence operates as a hydraulic system."
+    },
+    {
+      "day": 119,
+      "belief": "New, internationally moderate client leaders (like Eisenkot) prioritize patron alignment over unilateral kinetic demonstration.",
+      "confidence": "rejected",
+      "reason": "Eisenkot's government conducted the most significant strike on Hezbollah of his tenure within days of submitting to Trump's Iran veto, proving that moderate client leaders face acute domestic pressure to perform kinetic autonomy in secondary theaters."
     }
   ]
 }
