@@ -1,6 +1,6 @@
 {
-  "last_day": 120,
-  "last_date": "2026-12-30",
+  "last_day": 121,
+  "last_date": "2026-12-31",
   "beliefs": [
     {
       "day": 1,
@@ -1387,6 +1387,18 @@
       "belief": "Calibrated borderland rules of engagement can be maintained indefinitely through localized punitive strikes.",
       "confidence": "low",
       "reason": "Rules of engagement depend on mutual domestic capacity to absorb tactical damage; when a strike crosses the threshold of public humiliation for a fragile regime, the domestic survival instinct overrides borderland calibration and forces structural escalation."
+    },
+    {
+      "day": 121,
+      "belief": "Horizontal kinetic venting is primarily a client-state survival tactic deployed when an imperial patron forbids action in the main theater.",
+      "confidence": 0.2,
+      "reason": "Observed that the imperial hegemon itself deploys horizontal kinetic venting against peripheral dependencies (Cuba) to project domestic resolve precisely when liquidating or freezing commitments in primary theaters (Ukraine, Iran)."
+    },
+    {
+      "day": 121,
+      "belief": "Pretexts for military strikes against peripheral targets reflect newly emergent tactical capabilities in the target state.",
+      "confidence": 0.15,
+      "reason": "Lawmakers and analysts immediately challenged the claims of an imminent Cuban 'drone threat'; the Casablanca strike was functionally driven by domestic political signaling rather than external operational necessity."
     }
   ]
 }
