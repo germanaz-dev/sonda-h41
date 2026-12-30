@@ -1,6 +1,6 @@
 {
-  "last_day": 119,
-  "last_date": "2026-12-29",
+  "last_day": 120,
+  "last_date": "2026-12-30",
   "beliefs": [
     {
       "day": 1,
@@ -1375,6 +1375,18 @@
       "belief": "New, internationally moderate client leaders (like Eisenkot) prioritize patron alignment over unilateral kinetic demonstration.",
       "confidence": "rejected",
       "reason": "Eisenkot's government conducted the most significant strike on Hezbollah of his tenure within days of submitting to Trump's Iran veto, proving that moderate client leaders face acute domestic pressure to perform kinetic autonomy in secondary theaters."
+    },
+    {
+      "day": 120,
+      "belief": "Horizontal venting into secondary proxy theaters functions as a sustainable mechanism for preserving domestic deterrence while respecting imperial patron vetoes.",
+      "confidence": "rejected",
+      "reason": "As demonstrated by the 1966 Samu raid, secondary theaters are not inert hydraulic shock-absorbers; their internal political ecosystems cannot absorb external kinetic humiliation without shattering domestic legitimacy, which forces them into radicalization and direct alliance with the primary adversary."
+    },
+    {
+      "day": 120,
+      "belief": "Calibrated borderland rules of engagement can be maintained indefinitely through localized punitive strikes.",
+      "confidence": "low",
+      "reason": "Rules of engagement depend on mutual domestic capacity to absorb tactical damage; when a strike crosses the threshold of public humiliation for a fragile regime, the domestic survival instinct overrides borderland calibration and forces structural escalation."
     }
   ]
 }
