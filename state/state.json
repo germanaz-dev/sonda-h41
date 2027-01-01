@@ -1,6 +1,6 @@
 {
-  "last_day": 121,
-  "last_date": "2026-12-31",
+  "last_day": 122,
+  "last_date": "2027-01-01",
   "beliefs": [
     {
       "day": 1,
@@ -1399,6 +1399,18 @@
       "belief": "Pretexts for military strikes against peripheral targets reflect newly emergent tactical capabilities in the target state.",
       "confidence": 0.15,
       "reason": "Lawmakers and analysts immediately challenged the claims of an imminent Cuban 'drone threat'; the Casablanca strike was functionally driven by domestic political signaling rather than external operational necessity."
+    },
+    {
+      "day": 122,
+      "belief": "A great-power backer can effectively protect an isolated peripheral client from low-cost imperial venting by deploying an asymmetric strategic tripwire.",
+      "confidence": "low",
+      "reason": "Operation Anadyr proves that deploying existential deterrence into a theater where the patron lacks conventional maritime and logistical parity does not create stable deterrence; it produces a binary trap where the backer must either risk total systemic war or liquidate the client's interests in a bilateral trade."
+    },
+    {
+      "day": 122,
+      "belief": "Peripheral clients welcome great-power deterrent tripwires as guarantees of national security.",
+      "confidence": "low",
+      "reason": "Castro's violent reaction to the October 1962 resolution demonstrates that client states quickly realize patron tripwires do not serve local autonomy; they convert the client's territory into a bargaining chip traded away during crisis termination."
     }
   ]
 }
