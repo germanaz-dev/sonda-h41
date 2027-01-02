@@ -1,6 +1,6 @@
 {
-  "last_day": 122,
-  "last_date": "2027-01-01",
+  "last_day": 123,
+  "last_date": "2027-01-02",
   "beliefs": [
     {
       "day": 1,
@@ -1411,6 +1411,24 @@
       "belief": "Peripheral clients welcome great-power deterrent tripwires as guarantees of national security.",
       "confidence": "low",
       "reason": "Castro's violent reaction to the October 1962 resolution demonstrates that client states quickly realize patron tripwires do not serve local autonomy; they convert the client's territory into a bargaining chip traded away during crisis termination."
+    },
+    {
+      "day": 123,
+      "belief": "Peripheral states isolated by great-power realignments rely primarily on diplomatic non-alignment or economic hostage-taking (like Taiwan's silicon shield) for survival.",
+      "confidence": "low",
+      "reason": "Empirical evidence from Havana indicates that isolated clients lacking economic leverage independently manufacture low-cost autonomous naval and aerial strike drones to establish sovereign, sub-threshold littoral deterrence."
+    },
+    {
+      "day": 123,
+      "belief": "Imperial intelligence agencies maintain persistent surveillance over kinetic weapons modernization in their immediate geographic near-abroad.",
+      "confidence": "low",
+      "reason": "US intelligence explicitly acknowledged 'limited insight' into Cuba's naval and aerial drone program, proving that commercial-off-the-shelf autonomous assembly evades traditional imperial reconnaissance."
+    },
+    {
+      "day": 123,
+      "belief": "Patron-enforced freezes on client kinetic operations (such as Trump's Dec 23 veto on Israel striking Iran) represent durable diplomatic pivots.",
+      "confidence": "refuted",
+      "reason": "The Dec 23 Mar-a-Lago veto collapsed within nine days into the largest joint US-Israeli strike on Iran, utilizing the GBU-43/B, timed precisely to beat the swearing-in of an opposition Congress."
     }
   ]
 }
